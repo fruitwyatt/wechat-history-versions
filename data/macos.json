@@ -1,5 +1,55 @@
 [
   {
+    "tag": "4.2.1.98",
+    "slug": "4.2.1.98",
+    "version": "4.2.1.98",
+    "release_url": "https://github.com/zsbai/wechat-versions/releases/tag/4.2.1.98",
+    "published_at": "2026-12-10T23:44:53Z",
+    "prerelease": false,
+    "official_url": "https://dldir1v6.qq.com/weixin/Universal/Mac/WeChatMac_4.2.1.dmg",
+    "sha256": "fff298c92a460bb3cdc2a2695f04b1aeab7228167f51f47a3333c226252de92a",
+    "md5": null,
+    "assets": [
+      {
+        "name": "WeChatMac-4.2.1.98.dmg",
+        "size": 523594295,
+        "url": "https://github.com/zsbai/wechat-versions/releases/download/4.2.1.98/WeChatMac-4.2.1.98.dmg",
+        "sha256": "fff298c92a460bb3cdc2a2695f04b1aeab7228167f51f47a3333c226252de92a"
+      },
+      {
+        "name": "WeChatMac-4.2.1.98.dmg.sha256",
+        "size": 287,
+        "url": "https://github.com/zsbai/wechat-versions/releases/download/4.2.1.98/WeChatMac-4.2.1.98.dmg.sha256",
+        "sha256": "b79f9efb5441da0abcec6c64f67d85c873d81da7381b111ab2d810d0ec3145f2"
+      }
+    ]
+  },
+  {
+    "tag": "4.2.1.96",
+    "slug": "4.2.1.96",
+    "version": "4.2.1.96",
+    "release_url": "https://github.com/zsbai/wechat-versions/releases/tag/4.2.1.96",
+    "published_at": "2026-12-07T20:40:08Z",
+    "prerelease": false,
+    "official_url": "https://dldir1v6.qq.com/weixin/Universal/Mac/WeChatMac_4.2.1.dmg",
+    "sha256": "3410fa0befe066e5eac21967b68b6a4d0d3951d1ecbf752610b901861890ad47",
+    "md5": null,
+    "assets": [
+      {
+        "name": "WeChatMac-4.2.1.96.dmg",
+        "size": 523587155,
+        "url": "https://github.com/zsbai/wechat-versions/releases/download/4.2.1.96/WeChatMac-4.2.1.96.dmg",
+        "sha256": "3410fa0befe066e5eac21967b68b6a4d0d3951d1ecbf752610b901861890ad47"
+      },
+      {
+        "name": "WeChatMac-4.2.1.96.dmg.sha256",
+        "size": 287,
+        "url": "https://github.com/zsbai/wechat-versions/releases/download/4.2.1.96/WeChatMac-4.2.1.96.dmg.sha256",
+        "sha256": "a8ea22cc6b931c69d53bb798f27c954a5266589c9e9ec3b7b8a8ca3b2ca47760"
+      }
+    ]
+  },
+  {
     "tag": "4.2.1.12",
     "slug": "4.2.1.12",
     "version": "4.2.1.12",

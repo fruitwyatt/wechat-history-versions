@@ -17,4 +17,4 @@
 - [较新版本：微信 8.0.66](../8.0.66/)
 - [较旧版本：微信 8.0.64](../8.0.64/)
 
-数据来源：[原始版本记录](https://github.com/DJB-Developer/wechat-android-history-versions/blob/e581935add19b390b9871dbae45f272e4846d850/version.json)。本页仅包含来源中实际存在的记录，不推测缺失版本。
+数据来源：[原始版本记录](https://github.com/DJB-Developer/wechat-android-history-versions/blob/5e94ca951890d610fea063194135a94517e4e5ea/version.json)。本页仅包含来源中实际存在的记录，不推测缺失版本。
